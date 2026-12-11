@@ -3,6 +3,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
+import VoucherModal from "./components/VoucherModal";
 import Home from "./pages/Home";
 import Impressum from "./pages/Impressum";
 import Datenschutz from "./pages/Datenschutz";
@@ -10,6 +11,7 @@ import Datenschutz from "./pages/Datenschutz";
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
+    if (hash === "#gutschein") return;
     if (hash) {
       document.getElementById(hash.slice(1))?.scrollIntoView();
     } else {
@@ -34,6 +36,7 @@ export default function App() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <VoucherModal />
     </>
   );
 }

@@ -6,12 +6,15 @@ import "@fontsource-variable/inter";
 import "./index.css";
 import App from "./App";
 import { LangProvider } from "./i18n";
+import { VoucherProvider } from "./voucher";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <BrowserRouter>
       <LangProvider>
-        <App />
+        <VoucherProvider>
+          <App />
+        </VoucherProvider>
       </LangProvider>
     </BrowserRouter>
   </React.StrictMode>,
