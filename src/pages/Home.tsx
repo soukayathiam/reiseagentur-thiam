@@ -24,17 +24,17 @@ export default function Home() {
           <p className="text-sm font-semibold uppercase tracking-[0.12em] text-ochre">
             {t.hero.eyebrow}
           </p>
-          <h1 className="font-serif text-5xl font-normal leading-[1.05] md:text-6xl">
+          <h1 className="font-serif text-[44px] font-normal leading-[1.06] tracking-[-0.01em] sm:text-5xl md:text-[56px] lg:text-6xl">
             {t.hero.title}
           </h1>
           <p className="max-w-lg text-lg leading-relaxed text-muted md:text-[19px]">
             {t.hero.lead}
           </p>
-          <div className="flex flex-wrap gap-3">
-            <a href="#kontakt" className="rounded-full bg-sun px-7 py-4 font-semibold text-ink no-underline hover:brightness-95">
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href="#kontakt" className="whitespace-nowrap rounded-full bg-sun px-6 py-4 text-center font-semibold text-ink no-underline hover:brightness-95">
               {t.hero.ctaRequest}
             </a>
-            <a href={waLink} target="_blank" rel="noopener noreferrer" className="rounded-full border-[1.5px] border-ink px-7 py-[15px] font-medium text-ink no-underline hover:bg-ink hover:text-cream">
+            <a href={waLink} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap rounded-full border-[1.5px] border-ink px-6 py-[15px] text-center font-medium text-ink no-underline hover:bg-ink hover:text-cream">
               {t.hero.ctaWhatsapp}
             </a>
           </div>
@@ -92,8 +92,9 @@ export default function Home() {
       {/* Über uns */}
       <section id="ueber" className="mx-auto max-w-6xl scroll-mt-20 px-5 pb-20 md:px-8 md:pb-24">
         <div className="grid gap-10 border-t border-line pt-16 md:grid-cols-2 md:gap-14">
-          <h2 className="font-serif text-4xl font-normal leading-[1.1] md:text-5xl">
-            {t.about.titleA}<span className="bg-sun px-2 [box-decoration-break:clone]">{t.about.titleB}</span>
+          <h2 className="font-serif text-4xl font-normal leading-[1.15] md:text-5xl">
+            <span className="block">{t.about.titleA.trim()}</span>
+            <span className="block"><span className="marker">{t.about.titleB}</span></span>
           </h2>
           <div className="flex flex-col gap-5 text-[17px] leading-[1.65] text-muted">
             <p>{t.about.p1}</p>
