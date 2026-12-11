@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
-import { brand, contact } from "../content";
+import { brand, contact, whatsapp } from "../content";
 
 const nav = [
   { href: "/#leistungen", label: "Leistungen" },
@@ -26,8 +26,8 @@ export default function Header() {
               {n.label}
             </Link>
           ))}
-          <a href={contact.phoneHref} className="rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline hover:bg-black">
-            {contact.phone}
+          <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline hover:bg-black">
+            WhatsApp schreiben
           </a>
         </nav>
 
@@ -51,9 +51,14 @@ export default function Header() {
               {n.label}
             </Link>
           ))}
-          <a href={contact.phoneHref} className="mt-3 inline-block rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline">
-            {contact.phone} anrufen
-          </a>
+          <div className="mt-3 flex flex-wrap gap-3">
+            <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline">
+              WhatsApp schreiben
+            </a>
+            <a href={contact.phoneHref} className="inline-block rounded-full border border-ink px-5 py-3 font-medium text-ink no-underline">
+              Anrufen
+            </a>
+          </div>
         </nav>
       )}
     </header>
