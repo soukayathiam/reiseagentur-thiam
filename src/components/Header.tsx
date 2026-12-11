@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
-import { contact } from "../content";
+import { brand, contact } from "../content";
 
 const nav = [
   { href: "/#leistungen", label: "Leistungen" },
@@ -16,8 +16,8 @@ export default function Header() {
     <header className="sticky top-0 z-20 border-b border-line/60 bg-cream/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 md:px-8">
         <Link to="/" className="flex items-center gap-3 text-ink no-underline" onClick={() => setOpen(false)}>
-          <Logo size={40} />
-          <span className="font-serif text-lg font-semibold leading-tight md:text-xl">{contact.name}</span>
+          <Logo size={44} />
+          <span className="font-serif text-xl font-semibold leading-tight tracking-[-0.01em] md:text-[22px]">{brand}</span>
         </Link>
 
         <nav className="hidden items-center gap-7 text-[15px] md:flex" aria-label="Hauptnavigation">
