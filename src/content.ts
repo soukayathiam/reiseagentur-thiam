@@ -15,11 +15,20 @@ export const contact = {
   mobileHref: "tel:+4915118005746",
   fax: "089 470 99 181",
   email: "info@reiseagentur-thiam.de",
-  hours: "[Erreichbarkeit, z. B. Mo–Fr 9–18 Uhr]",
+  hours: "Mo–Fr 9–18 Uhr",
   vatId: "[USt-IdNr. eintragen oder Zeile entfernen]",
 };
 
-// TODO: Mit Sabine abstimmen, welche Leistungen sie wirklich anbietet.
+// WhatsApp: öffnet nur einen Link zu WhatsApp, es wird kein Skript von WhatsApp geladen.
+export const whatsapp = {
+  number: "4915118005746",
+  display: "0151 180 057 46",
+  message: "Hallo Frau Thiam, ich interessiere mich für eine Reise.",
+  get href() {
+    return `https://wa.me/${this.number}?text=${encodeURIComponent(this.message)}`;
+  },
+};
+
 export const services = [
   { title: "Flüge", text: "Linien- und Ferienflüge weltweit, mit Blick auf Verbindungen und Tarife." },
   { title: "Pauschalreisen", text: "Ausgewählte Hotels und Veranstalter, passend zu Ihren Wünschen." },
@@ -30,7 +39,7 @@ export const services = [
 ];
 
 export const steps = [
-  { title: "Gespräch", text: "Sie erzählen uns, wovon Sie träumen, am Telefon, per Mail oder vor Ort." },
+  { title: "Gespräch", text: "Sie erzählen uns, wovon Sie träumen: am Telefon, per WhatsApp, per Mail oder vor Ort." },
   { title: "Angebot", text: "Wir stellen passende Optionen zusammen und buchen, sobald alles stimmt." },
   { title: "Betreuung", text: "Vor, während und nach der Reise sind wir für Sie erreichbar." },
 ];
