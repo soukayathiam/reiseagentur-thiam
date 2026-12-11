@@ -23,7 +23,7 @@ export default function Home() {
             Persönliche Reiseberatung in München · seit 1998
           </p>
           <h1 className="font-serif text-5xl font-normal leading-[1.05] md:text-6xl">
-            Die Welt gehört dem, der sie genießt.
+            Die Welt gehört denen, die sie genießen.
           </h1>
           <p className="max-w-lg text-lg leading-relaxed text-muted md:text-[19px]">
             Sie wissen wohin, wir machen den Rest. Von der ersten Idee bis zur Rückkehr: individuell beraten,
