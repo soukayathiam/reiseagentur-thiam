@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { whatsapp } from "../content";
+import { useLang } from "../i18n";
 
 const KEY = "wa-hinweis-geschlossen";
 
@@ -13,6 +14,7 @@ function WhatsAppIcon({ size = 30 }: { size?: number }) {
 
 export default function WhatsAppButton() {
   const [hint, setHint] = useState(false);
+  const { t, waLink } = useLang();
 
   useEffect(() => {
     let closed = false;
@@ -42,22 +44,22 @@ export default function WhatsAppButton() {
           <button
             type="button"
             onClick={closeHint}
-            aria-label="Hinweis schließen"
+            aria-label={t.waHint.close}
             className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-ink text-xs text-cream"
           >
             ×
           </button>
-          <span className="font-semibold">Lieber per WhatsApp?</span>
+          <span className="font-semibold">{t.waHint.title}</span>
           <br />
-          Schreiben Sie uns, wir antworten persönlich.
+          {t.waHint.text}
         </div>
       )}
       <a
-        href={whatsapp.href}
+        href={waLink}
         target="_blank"
         rel="noopener noreferrer"
         onClick={closeHint}
-        aria-label={`Per WhatsApp schreiben (${whatsapp.display})`}
+        aria-label={`${t.waHint.aria} (${whatsapp.display})`}
         className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#25D366] no-underline shadow-[0_8px_24px_rgba(37,211,102,0.45)] transition hover:scale-105"
       >
         <WhatsAppIcon />

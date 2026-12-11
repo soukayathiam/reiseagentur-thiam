@@ -1,16 +1,17 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
-import { brand, contact, whatsapp } from "../content";
-
-const nav = [
-  { href: "/#leistungen", label: "Leistungen" },
-  { href: "/#ueber", label: "Über uns" },
-  { href: "/#kontakt", label: "Kontakt" },
-];
+import { brand, contact } from "../content";
+import { LanguageSwitch, useLang } from "../i18n";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const { t, waLink } = useLang();
+  const nav = [
+    { href: "/#leistungen", label: t.nav.services },
+    { href: "/#ueber", label: t.nav.about },
+    { href: "/#kontakt", label: t.nav.contact },
+  ];
 
   return (
     <header className="sticky top-0 z-20 border-b border-line/60 bg-cream/90 backdrop-blur">
@@ -20,21 +21,22 @@ export default function Header() {
           <span className="font-serif text-xl font-semibold leading-tight tracking-[-0.01em] md:text-[22px]">{brand}</span>
         </Link>
 
-        <nav className="hidden items-center gap-7 text-[15px] md:flex" aria-label="Hauptnavigation">
+        <nav className="hidden items-center gap-6 text-[15px] lg:flex" aria-label={t.mainNav}>
           {nav.map((n) => (
-            <Link key={n.href} to={n.href} className="text-ink no-underline hover:underline">
+            <Link key={n.href} to={n.href} className="whitespace-nowrap text-ink no-underline hover:underline">
               {n.label}
             </Link>
           ))}
-          <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline hover:bg-black">
-            WhatsApp schreiben
+          <LanguageSwitch />
+          <a href={waLink} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline hover:bg-black">
+            {t.whatsappCta}
           </a>
         </nav>
 
         <button
           type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-ink md:hidden"
-          aria-label={open ? "Menü schließen" : "Menü öffnen"}
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-ink lg:hidden"
+          aria-label={open ? t.menuClose : t.menuOpen}
           aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
@@ -45,18 +47,19 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-line/60 px-5 pb-6 pt-2 md:hidden" aria-label="Mobile Navigation">
+        <nav className="border-t border-line/60 px-5 pb-6 pt-4 lg:hidden" aria-label={t.mobileNav}>
+          <LanguageSwitch className="mb-2 w-fit" />
           {nav.map((n) => (
             <Link key={n.href} to={n.href} onClick={() => setOpen(false)} className="block py-3 text-lg text-ink no-underline">
               {n.label}
             </Link>
           ))}
           <div className="mt-3 flex flex-wrap gap-3">
-            <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline">
-              WhatsApp schreiben
+            <a href={waLink} target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-ink px-5 py-3 font-medium text-cream no-underline">
+              {t.whatsappCta}
             </a>
             <a href={contact.phoneHref} className="inline-block rounded-full border border-ink px-5 py-3 font-medium text-ink no-underline">
-              Anrufen
+              {t.call}
             </a>
           </div>
         </nav>
