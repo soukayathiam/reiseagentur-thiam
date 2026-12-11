@@ -1,6 +1,9 @@
 // Alle Inhalte an einer Stelle, damit sie leicht (auch in Lovable) angepasst werden können.
 // Platzhalter in [eckigen Klammern] müssen vor dem Livegang ersetzt werden.
 
+// Markenname (Logo, Header). Der rechtliche Name steht in contact.name.
+export const brand = "Reiseagentur Thiam";
+
 export const contact = {
   name: "Reiseagentur Sabine Thiam",
   owner: "Sabine Thiam",
