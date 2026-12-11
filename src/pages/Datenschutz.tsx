@@ -24,6 +24,13 @@ export default function Datenschutz() {
           Inhalte von Drittanbietern ein. Der WhatsApp-Kontakt ist ein einfacher Link (siehe Abschnitt 5). Schriftarten werden direkt von unserem Server geladen, nicht von externen
           Diensten.
         </p>
+        <p>
+          Damit die Website Ihre gewählte Sprache wiedererkennt, wird diese Auswahl lokal in Ihrem Browser gespeichert
+          (localStorage). Außerdem merkt sich der Browser für die Dauer des Besuchs, ob Sie den WhatsApp-Hinweis
+          geschlossen haben (sessionStorage). Diese Angaben verlassen Ihr Gerät nicht und sind für die von Ihnen
+          gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können sie jederzeit über die
+          Einstellungen Ihres Browsers löschen.
+        </p>
       </section>
 
       <section>

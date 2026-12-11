@@ -21,10 +21,7 @@ export default function Impressum() {
       <section>
         <h2>Kontakt</h2>
         <p>
-          Telefon: <a href={contact.phoneHref}>{contact.phone}</a>
-
-          <br />
-          Fax: {contact.fax}
+          Telefon und WhatsApp: <a href={contact.phoneHref}>{contact.phone}</a>
           <br />
           E-Mail: <a href={`mailto:${contact.email}`}>{contact.email}</a>
         </p>
