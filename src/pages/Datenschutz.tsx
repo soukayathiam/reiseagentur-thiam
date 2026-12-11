@@ -21,7 +21,7 @@ export default function Datenschutz() {
         <h2>2. Überblick</h2>
         <p>
           Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Werkzeuge und bindet keine
-          Inhalte von Drittanbietern ein. Schriftarten werden direkt von unserem Server geladen, nicht von externen
+          Inhalte von Drittanbietern ein. Der WhatsApp-Kontakt ist ein einfacher Link (siehe Abschnitt 5). Schriftarten werden direkt von unserem Server geladen, nicht von externen
           Diensten.
         </p>
       </section>
@@ -35,9 +35,9 @@ export default function Datenschutz() {
           einer sicheren und stabilen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO).
         </p>
         <p>
-          Eine Übermittlung in die USA ist möglich. Sie stützt sich auf [EU-US Data Privacy Framework bzw.
-          Standardvertragsklauseln, bitte prüfen]. Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung [bitte
-          abschließen und prüfen].
+          Eine Übermittlung in die USA ist möglich. Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung, der
+          Bestandteil der Nutzungsbedingungen von Netlify ist. Die Übermittlung erfolgt auf Grundlage der darin
+          vereinbarten Garantien, insbesondere der Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).
         </p>
       </section>
 
@@ -57,7 +57,19 @@ export default function Datenschutz() {
       </section>
 
       <section>
-        <h2>5. Ihre Rechte</h2>
+        <h2>5. Kontakt über WhatsApp</h2>
+        <p>
+          Auf dieser Website gibt es einen Link zu WhatsApp. Beim bloßen Besuch der Seite werden keine Daten an
+          WhatsApp übertragen. Erst wenn Sie den Link anklicken, öffnet sich WhatsApp, ein Dienst der WhatsApp
+          Ireland Limited, Merrion Road, Dublin 4, Irland. Dabei gelten die Datenschutzbestimmungen von WhatsApp.
+          Wenn Sie uns über WhatsApp schreiben, verarbeiten wir Ihre Telefonnummer, Ihren Namen und Ihre Nachricht, um
+          Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO). Wenn Sie das nicht möchten, erreichen Sie uns auch
+          per Telefon, E-Mail oder über das Kontaktformular.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Ihre Rechte</h2>
         <p>
           Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten,
           auf Datenübertragbarkeit sowie auf Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f
@@ -69,7 +81,7 @@ export default function Datenschutz() {
         </p>
       </section>
 
-      <p className="text-sm">Stand: [Datum eintragen]</p>
+      <p className="text-sm">Stand: 11. Dezember 2026</p>
     </LegalPage>
   );
 }

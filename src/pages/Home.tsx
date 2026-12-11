@@ -1,6 +1,6 @@
 import heroImg from "../assets/sabine-mykonos.webp";
 import ContactForm from "../components/ContactForm";
-import { contact, services, steps } from "../content";
+import { contact, services, steps, whatsapp } from "../content";
 
 function ServiceIcon() {
   return (
@@ -43,10 +43,10 @@ export default function Home() {
             src={heroImg}
             alt="Sabine Thiam bei Sonnenuntergang auf einer griechischen Insel"
             className="aspect-[4/5] w-full rounded-b-3xl rounded-t-[240px] object-cover object-[50%_40%]"
-            width={1130}
-            height={1250}
+            width={1040}
+            height={1300}
           />
-          <div className="absolute -left-2 bottom-8 rounded-2xl bg-cream px-5 py-4 shadow-[0_12px_32px_rgba(43,38,32,0.12)] md:-left-6">
+          <div className="absolute bottom-6 right-3 rounded-2xl md:bottom-8 md:right-auto md:-left-6 bg-cream px-5 py-4 shadow-[0_12px_32px_rgba(43,38,32,0.12)]">
             <div className="font-serif text-3xl font-semibold">1998</div>
             <div className="text-sm text-muted">gegründet in München</div>
           </div>
@@ -116,6 +116,7 @@ export default function Home() {
               <span>{contact.street}, {contact.city}</span>
               <a href={contact.phoneHref} className="text-sun">Telefon {contact.phone}</a>
               <a href={contact.mobileHref} className="text-sun">Mobil {contact.mobile}</a>
+              <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="text-sun">WhatsApp {whatsapp.display}</a>
               <a href={`mailto:${contact.email}`} className="text-sun">{contact.email}</a>
               <span className="text-[#D9D1C4]">{contact.hours}</span>
             </address>

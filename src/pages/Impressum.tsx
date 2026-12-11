@@ -8,9 +8,9 @@ export default function Impressum() {
       <section>
         <h2>Angaben gemäß § 5 DDG</h2>
         <p>
-          {contact.name}
+          {contact.owner}
           <br />
-          Inhaberin: {contact.owner}
+          {contact.name}
           <br />
           {contact.street}
           <br />
@@ -37,12 +37,26 @@ export default function Impressum() {
       </section>
 
       <section>
+        <h2>Vermittlung von Reiseversicherungen</h2>
+        <p>
+          Wir vermitteln Reiseversicherungen als Ergänzung zu Reiseleistungen. Dafür sind wir als Annexvermittler nach
+          § 34d Abs. 8 Nr. 1 Gewerbeordnung von der Erlaubnis- und Registrierungspflicht ausgenommen.
+        </p>
+        <p>
+          Beschwerdestelle bei Streitigkeiten mit Versicherungsvermittlern: Versicherungsombudsmann e.V., Postfach 08 06 32,
+          10006 Berlin, <a href="https://www.versicherungsombudsmann.de">www.versicherungsombudsmann.de</a>
+        </p>
+      </section>
+
+      <section>
         <h2>Verbraucherstreitbeilegung</h2>
         <p>
           Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
           Verbraucherschlichtungsstelle teilzunehmen.
         </p>
       </section>
+
+      <p className="text-sm">Stand: 11. Dezember 2026</p>
     </LegalPage>
   );
 }
