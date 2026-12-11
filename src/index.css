@@ -12,6 +12,25 @@
   a {
     @apply underline-offset-4;
   }
+  /* Saubere Umbrüche in allen Sprachen: Überschriften ausgeglichen, Fließtext ohne einzelne Wörter in der letzten Zeile */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  li,
+  address {
+    text-wrap: pretty;
+  }
+  /* Markierung wie mit dem Textmarker, bricht sauber über mehrere Zeilen */
+  .marker {
+    background-image: linear-gradient(transparent 52%, theme("colors.sun") 52%, theme("colors.sun") 92%, transparent 92%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding: 0 0.12em;
+    margin: 0 -0.12em;
+  }
   :focus-visible {
     @apply outline outline-2 outline-offset-2 outline-ink;
   }
