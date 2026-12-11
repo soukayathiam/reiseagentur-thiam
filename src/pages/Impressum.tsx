@@ -22,8 +22,7 @@ export default function Impressum() {
         <h2>Kontakt</h2>
         <p>
           Telefon: <a href={contact.phoneHref}>{contact.phone}</a>
-          <br />
-          Mobil: <a href={contact.mobileHref}>{contact.mobile}</a>
+
           <br />
           Fax: {contact.fax}
           <br />

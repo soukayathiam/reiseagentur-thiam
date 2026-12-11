@@ -33,8 +33,8 @@ export default function Home() {
             <a href="#kontakt" className="rounded-full bg-sun px-7 py-4 font-semibold text-ink no-underline hover:brightness-95">
               Reise anfragen
             </a>
-            <a href={contact.phoneHref} className="rounded-full border-[1.5px] border-ink px-7 py-[15px] font-medium text-ink no-underline hover:bg-ink hover:text-cream">
-              Jetzt anrufen
+            <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="rounded-full border-[1.5px] border-ink px-7 py-[15px] font-medium text-ink no-underline hover:bg-ink hover:text-cream">
+              Per WhatsApp schreiben
             </a>
           </div>
         </div>
@@ -114,9 +114,8 @@ export default function Home() {
             </p>
             <address className="flex flex-col gap-1.5 not-italic leading-relaxed">
               <span>{contact.street}, {contact.city}</span>
-              <a href={contact.phoneHref} className="text-sun">Telefon {contact.phone}</a>
-              <a href={contact.mobileHref} className="text-sun">Mobil {contact.mobile}</a>
               <a href={whatsapp.href} target="_blank" rel="noopener noreferrer" className="text-sun">WhatsApp {whatsapp.display}</a>
+              <a href={contact.phoneHref} className="text-sun">Telefon {contact.phone}</a>
               <a href={`mailto:${contact.email}`} className="text-sun">{contact.email}</a>
               <span className="text-[#D9D1C4]">{contact.hours}</span>
             </address>
