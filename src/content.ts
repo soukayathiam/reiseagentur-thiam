@@ -9,10 +9,9 @@ export const contact = {
   owner: "Sabine Thiam",
   street: "Josephsburgstraße 163a",
   city: "81825 München",
-  phone: "089 470 99 233",
-  phoneHref: "tel:+498947099233",
-  mobile: "0151 180 057 46",
-  mobileHref: "tel:+4915118005746",
+  // Hauptnummer = Mobil (auch WhatsApp). Festnetz wird nicht mehr genutzt.
+  phone: "0151 180 057 46",
+  phoneHref: "tel:+4915118005746",
   fax: "089 470 99 181",
   email: "info@reiseagentur-thiam.de",
   hours: "Mo–Fr 9–18 Uhr",
